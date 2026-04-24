@@ -1,0 +1,159 @@
+Record ID
+Interview start time
+Date/time of start of interview
+Study staff ID number
+Name of Health Facility (MRC) 
+What is the participant aged in?( choose either years or months)
+Enter age in completed years
+Enter age in months
+Gender
+What is the main activity or job do you do to earn income OR If you do not have regular employment, what is the main activity you engage in?
+Specify other main activity you engage in
+How was malaria diagnosed today?
+How many days ago did you first develop symptoms? 
+Have you taken any malaria medication in the last 30 days?   
+Specify the malaria medications taken (Indicate all that apply) (choice=Coartem (AL))
+Specify the malaria medications taken (Indicate all that apply) (choice=Amodiaquine_Artesunate (AS_AQ))
+Specify the malaria medications taken (Indicate all that apply) (choice=Quinine)
+Specify the malaria medications taken (Indicate all that apply) (choice=Chloroquine)
+Specify the malaria medications taken (Indicate all that apply) (choice=SP)
+Specify the malaria medications taken (Indicate all that apply) (choice=Amodiaquine)
+Specify the malaria medications taken (Indicate all that apply) (choice=Artesunate)
+Specify the malaria medications taken (Indicate all that apply) (choice=Duocotecxin)
+Specify the malaria medications taken (Indicate all that apply) (choice=Other)
+Specify the malaria medications taken (Indicate all that apply) (choice=Dont know)
+Specify the other Malaria medications taken
+What is your location of residence?  Country
+Specify other country of residence
+District of residence
+Specify other district of residence
+Subcounty of residence
+Specify other sub-county of residence
+Parish of residence
+Specify other Parish of residence
+Village of residence
+Specify other village of residence
+What is the furthest you have travelled in the past 1 month?
+In the past one month, how many overnight trips have you taken?. Enter 0 if no overnight trips were made
+Date of first night away from home on night trip1
+Date of last night away from home on night trip1
+What is your location of destination on night trip1?  Country
+Specify other country of destination on night tip1
+District of destination on night trip1
+Specify other district of destination on night trip1
+Sub-county of destination on night trip1
+Specify other destination sub-county  on night trip1
+Parish of destination on night trip1
+Specify other parish of destination on night trip1
+Village of destination on night trip1
+Specify the other village of destination on night trip1
+Main reason for travel  on night trip1
+How frequently is this trip taken? Trip1
+Measures taken by the study participant to prevent malaria during travel? on trip1  None
+Slept under a bed net on trip1
+Used mosquito repellents on trip1
+Used mosquito coils on trip 1
+Take antimalarial drugs on trip1
+ used Other Measure on trip1
+Specify other way you prevented Malaria during travel? on trip 1
+How frequently did you use this measure? on trip 1  None
+How frequently did you use this measure? on trip 1  Bednet
+How frequently did you use this measure? on trip 1  Mosquito Repellant
+How frequently did you use this measure? on trip 1  Mosquito Coil
+How frequently did you use this measure? on trip 1  Anti malarial drugs
+How frequently did you use this measure? on trip 1  Other
+Specify other way how frequently this measure was used on trip1
+Has anyone who travelled with you been diagnosed with malaria in the past week? on trip1
+If yes, and that person is here today for care, please record their OPD number 
+Date of first night away from home on night trip2
+Date of last night away from home on night trip2
+What is your location of destination on night trip2?  Country
+Specify other country of destination on night tip2
+District of destination on night trip2
+Specify other district of destination on night trip2
+Sub-county of destination on night trip2
+Specify other destination sub-county  on night trip2
+Parish of destination on night trip2
+Specify other parish of destination on night trip2
+Village of destination on night trip2
+Specify the other village of destination on night trip2
+Main reason for travel  on night trip2
+How frequently is this trip taken?(Trip2)
+Measures taken by the study participant to prevent malaria during travel? on trip2  None
+Slept under a bed net on trip2
+Used mosquito repellents on trip2
+Used mosquito coils on trip 2
+Take antimalarial drugs on trip2
+ used Other Measure on trip2
+Specify other way you prevented Malaria during travel? on trip 1.1
+How frequently did you use this none measure? on trip 2
+How frequently did you use this  bed net measure? on trip 2
+How frequently did you use this mosquito repellant measure? on trip 2
+How frequently did you use this mosquito coil measure? on trip 2
+How frequently did you use this  antimalarial measure? on trip 2
+How frequently did you use this other measure? on trip 2
+Specify other way how frequently this measure was used on trip2
+Has anyone who travelled with you been diagnosed with malaria in the past week? on trip2
+If yes, and that person is here today for care, please record their OPD number .1
+Date of first night away from home on night trip3
+Date of last night away from home on night trip3
+What is your location of destination on night trip3?  Country
+Specify other country of destination on night tip3
+District of destination on night trip3
+Specify other district of destination on night trip3
+Sub-county of destination on night trip3
+Specify other destination sub-county  on night trip3
+Parish of destination on night trip3
+Specify other parish of destination on night trip3
+Village of destination on night trip3
+Specify the other village of destination on night trip3
+Main reason for travel  on night trip3
+How frequently is this trip taken?(Trip3)
+Measures taken by the study participant to prevent malaria during travel? on trip3  None
+Slept under a bed net on trip3
+Used mosquito repellents on trip3
+Used mosquito coils on trip 3
+Take antimalarial drugs on trip3
+ used Other Measure on trip3
+Specify other way you prevented malaria during travel? on trip 3
+How frequently did you use this  none measure? on trip 3
+How frequently did you use this bed net measure? on trip 3
+How frequently did you use this  mosquito repellant measure? on trip 3
+How frequently did you use this mosquito coil measure? on trip 3
+How frequently did you use this  antimalarial measure? on trip 3
+How frequently did you use this other measure? on trip 3
+Specify other way how frequently this measure was used on trip3
+Has anyone who travelled with you been diagnosed with malaria in the past week? on trip3
+If yes, and that person is here today for care, please record their OPD number .2
+Date of first night away from home on night trip4
+Date of last night away from home on night trip4
+What is your location of destination on night trip4?  Country
+Specify other country of destination on night tip4
+District of destination on night trip4
+Specify other district of destination on night trip4
+Sub-county of destination on night trip4
+Specify other destination sub-county  on night trip4
+Parish of destination on night trip4
+Specify other parish of destination on night trip4
+Village of destination on night trip4
+Specify the other village of destination on night trip4
+Main reason for travel  on night trip4
+How frequently is this trip taken?(Night Trip4)
+Measures taken by the study participant to prevent malaria during travel? on trip4  None
+Slept under a bed net on trip4
+Used mosquito repellents on trip4
+Take antimalarial drugs on trip4
+ used Other Measure on trip4
+Specify other way you prevented malaria during travel? on trip 4
+How frequently did you use this none measure? on trip 4
+How frequently did you use bed nets on trip 4?
+How frequently did you use this mosquito repellant measure? on trip 4
+How frequently did you use this mosquito coil measure? on trip 4
+How frequently did you use this  antimalarial measure? on trip 4
+How frequently did you use this other measure? on trip 4
+Specify other way how frequently this measure was used on trip4
+Was a Filter Paper sample collected?
+Enter the last four character portion of the barcode( e.g if Barcode is IM-23-122-CASK then enter CASK in this field)
+Enter Full Sample barcode
+Please re-enter the barcode
+Complete?

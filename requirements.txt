@@ -1,0 +1,9 @@
+pandas>=1.5.0
+numpy>=1.20.0
+pyreadstat>=1.1.0
+flask>=2.3.0
+boxsdk>=3.0.0
+gunicorn>=21.0.0
+python-dotenv>=1.0.0
+pyarrow>=10.0.0
+

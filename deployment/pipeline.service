@@ -1,0 +1,16 @@
+[Unit]
+Description=REDCap Data Pipeline Web Service
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/opt/redcap-pipeline
+Environment="PATH=/opt/redcap-pipeline/venv/bin"
+ExecStart=/opt/redcap-pipeline/venv/bin/python -m pipeline.main --mode web --host 127.0.0.1 --port 5000
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+

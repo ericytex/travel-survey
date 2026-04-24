@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Data files
+data/*.csv
+data/*.dta
+data/*.xlsx
+output/*.dta
+output/*.csv
+
+# Logs
+logs/*.log
+*.log
+
+# Metadata
+metadata/versions.json
+metadata/*.json
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Large folders and specific excludes
+IMMRSEUG/
+IMMRSEUG.7z
+downloads/
+working folder/
+SyncTrash/
